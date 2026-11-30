@@ -29,9 +29,17 @@ For melodic metalcore, it is useful to compare tight rhythm guitar with a more s
 
 ## Effects at a Glance
 
-![Diagram of five guitar effects families: overdrive and distortion, fuzz and boost, modulation, delay and reverb, and compression and EQ.](effects-overview.svg)
+![[assets/guitar-effects-overview.svg]]
 
 *Figure 1. An overview of common guitar-effect families. The diagram compares their roles, not their required order in a pedalboard.*
+
+## Printable Drive Pedal Reference
+
+This original one-page PDF summarizes the controls and listening exercise described above.
+
+![[assets/drive-pedals-reference.pdf]]
+
+[Open or download the PDF](../assets/drive-pedals-reference.pdf)
 
 ## Explore Related Effects
 
