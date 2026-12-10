@@ -1,5 +1,6 @@
 ---
 title: Compression and EQ
+date: 2026-12-09
 ---
 
 # Compression and EQ
@@ -25,3 +26,15 @@ For example, a palm-muted rhythm part may need a different balance from a lead m
 Try comparing the same phrase with [[pedal-types/overdrive-and-distortion|overdrive and distortion]], then with compression and EQ added. Listen for clarity rather than simply loudness. A [[pedal-types/fuzz-and-boost|boost pedal]] can also change the signal entering a compressor or amp, and [[pedal-types/modulation-effects|modulation]] may change which frequencies stand out.
 
 > Small adjustments that support the whole song often work better than a dramatic setting that only sounds good in isolation.
+
+## Further reading
+
+- [BOSS — Pedal Partners: Combining Compression with Other Effects](https://articles.boss.info/pedal-partners-combining-compression-with-other-effects/) — [[references|source index]].
+
+## Continue exploring
+
+- [[pedal-types/index|Pedal types overview]]
+- [[tone-and-settings/clean-and-lead-tone|Clean and Lead Tone Settings]]
+
+
+[Home](../index.md) · [[pedal-types/index|Category overview]] · [[references|References]]

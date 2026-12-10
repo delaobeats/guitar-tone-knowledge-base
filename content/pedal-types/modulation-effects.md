@@ -1,5 +1,6 @@
 ---
 title: Modulation Effects
+date: 2026-12-09
 ---
 
 # Modulation Effects
@@ -29,3 +30,15 @@ This approach is useful for ambient introductions, quiet transitions, and the co
 ## Pedal Order and Tone
 
 Placing modulation after [[pedal-types/overdrive-and-distortion|distortion]] usually makes the sweep more distinct, while moving it earlier can make the drive change the modulation's character. The results depend on the exact pedals. If the sound becomes too bright or crowded, revisit [[pedal-types/compression-and-eq|EQ and dynamics]] before assuming the modulation is the problem.
+
+## Further reading
+
+- [Fender — Guitar Pedal Buying Guide for Beginners](https://www.fender.com/articles/parts-and-accessories/beginner-guitar-pedals) — [[references|source index]].
+
+## Continue exploring
+
+- [[pedal-types/index|Pedal types overview]]
+- [[signal-chain/pedal-order|A Practical Pedal Order]]
+
+
+[Home](../index.md) · [[pedal-types/index|Category overview]] · [[references|References]]

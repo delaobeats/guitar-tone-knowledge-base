@@ -1,11 +1,21 @@
 ---
 title: Signal Chain and Pedal Order
+date: 2026-12-09
 ---
----
+
 # Signal Chain and Pedal Order
 
-The order of guitar pedals can greatly affect the overall sound of a guitar rig. This section explains how different effects interact and how guitarists can arrange pedals to achieve their desired tone.
+Learn how effect placement changes the sound, from basic pedal order to gain staging and amplifier loops. Begin with a simple arrangement, then make controlled comparisons before committing to a layout.
 
-## Related Categories  
-  
-Understanding [[pedal-types/index|different types of guitar pedals]] helps guitarists determine the best signal chain order for their effects and achieve their desired sound.
+## Articles
+
+- [[signal-chain/pedal-order|A Practical Pedal Order]]
+- [[signal-chain/gain-staging|Gain Staging and Stacking Drives]]
+- [[signal-chain/effects-loops|Using an Amplifier Effects Loop]]
+
+## Related categories
+
+- [[pedal-types/index|Types of Guitar Pedals]]
+- [[tone-and-settings/index|Tone and Settings]]
+
+[[index|Home]] · [[references|References]]

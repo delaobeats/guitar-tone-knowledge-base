@@ -1,5 +1,6 @@
 ---
 title: Types of Guitar Pedals
+date: 2026-12-09
 ---
 
 # Types of Guitar Pedals
@@ -30,3 +31,5 @@ See also [[signal-chain/index|Signal Chain and Pedal Order]] to explore how plac
 - [BOSS: The Ultimate Guide to Guitar Effects Pedal Order](https://articles.boss.info/the-ultimate-guide-to-guitar-effects-pedal-order-and-signal-chain/?lang=en-US)
 
 **Don't imitate a sound. Create an identity.**
+
+[[index|Home]] · [[references|References]]

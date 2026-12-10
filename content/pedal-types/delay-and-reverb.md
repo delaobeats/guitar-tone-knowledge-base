@@ -1,5 +1,6 @@
 ---
 title: Delay and Reverb
+date: 2026-12-09
 ---
 
 # Delay and Reverb
@@ -27,3 +28,15 @@ A short room reverb can make a dry guitar feel more natural. A long hall or ambi
 ## Where They Connect
 
 [[pedal-types/modulation-effects|Chorus and other modulation effects]] can make echoes move or shimmer. [[pedal-types/compression-and-eq|EQ]] may help reduce muddy frequencies in long ambient trails. See [[signal-chain/index|signal chain and pedal order]] for why delay and reverb are commonly placed toward the end of a chain, while remembering that experimental orders can sound great too.
+
+## Further reading
+
+- [Fender — Guitar Pedal Buying Guide for Beginners](https://www.fender.com/articles/parts-and-accessories/beginner-guitar-pedals) — [[references|source index]].
+
+## Continue exploring
+
+- [[pedal-types/index|Pedal types overview]]
+- [[tone-and-settings/ambient-guitar|Creating Atmospheric Guitar Layers]]
+
+
+[Home](../index.md) · [[pedal-types/index|Category overview]] · [[references|References]]

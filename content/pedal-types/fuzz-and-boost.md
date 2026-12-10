@@ -1,5 +1,6 @@
 ---
 title: Fuzz and Boost
+date: 2026-12-09
 ---
 
 # Fuzz and Boost
@@ -25,3 +26,15 @@ Try this experiment:
 3. Move the boost after the gain stage, if your setup allows, and compare the volume change.
 
 If the boosted sound becomes harsh or muddy, revisit [[pedal-types/compression-and-eq|compression and EQ]]. The goal is not to collect gain pedals for their own sake; it is to know what each one contributes to the arrangement.
+
+## Further reading
+
+- [Fender — Guitar Pedal Buying Guide for Beginners](https://www.fender.com/articles/parts-and-accessories/beginner-guitar-pedals) — [[references|source index]].
+
+## Continue exploring
+
+- [[pedal-types/index|Pedal types overview]]
+- [[signal-chain/pedal-order|A Practical Pedal Order]]
+
+
+[Home](../index.md) · [[pedal-types/index|Category overview]] · [[references|References]]

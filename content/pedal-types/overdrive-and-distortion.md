@@ -1,5 +1,6 @@
 ---
 title: Overdrive and Distortion
+date: 2026-12-09
 ---
 
 # Overdrive and Distortion
@@ -44,3 +45,15 @@ This original one-page PDF summarizes the controls and listening exercise descri
 ## Explore Related Effects
 
 Compare saturated gain with [[pedal-types/fuzz-and-boost|fuzz and boost]], or learn how [[pedal-types/delay-and-reverb|delay and reverb]] can give driven leads more space. The location of these pedals in the rig also matters, as explained in [[signal-chain/index|signal chain and pedal order]].
+
+## Further reading
+
+- [BOSS — Pedal Partners: Combining Distortion with Other Effects](https://articles.boss.info/pedal-partners-combining-distortion-with-other-effects/) — [[references|source index]].
+
+## Continue exploring
+
+- [[pedal-types/index|Pedal types overview]]
+- [[signal-chain/pedal-order|A Practical Pedal Order]]
+
+
+[Home](../index.md) · [[pedal-types/index|Category overview]] · [[references|References]]

@@ -1,5 +1,6 @@
 ---
 title: Guitar Tone Knowledge Base
+date: 2026-12-09
 ---
 
 # Guitar Tone Knowledge Base
@@ -28,3 +29,14 @@ My goal is to organize what I've learned, share useful information, and continue
 - [[power-and-cables/index|Power Supplies and Cables]]
 - [[tone-and-settings/index|Tone and Pedal Settings]]
 - [[maintenance/index|Maintenance and Troubleshooting]]
+
+## Start here
+
+- New to pedals? Read [[pedal-types/overdrive-and-distortion|Overdrive and Distortion]] and [[signal-chain/pedal-order|A Practical Pedal Order]].
+- Building a board? Begin with [[pedalboard-setup/planning-a-board|Planning a Pedalboard]] and [[power-and-cables/power-specifications|Understanding Pedal Power Specifications]].
+- Looking for a sound? Try [[tone-and-settings/ambient-guitar|Creating Atmospheric Guitar Layers]] or [[tone-and-settings/heavy-rhythm-tone|Dialing In Heavy Rhythm Guitar]].
+- Troubleshooting? Use [[maintenance/no-signal|Troubleshooting a Missing Guitar Signal]].
+
+This site includes 20 detailed articles across six categories. Each article links to related topics so readers can explore by effect type or by the problem they are trying to solve.
+
+[[about|About me]] · [[references|References]]
